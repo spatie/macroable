@@ -66,7 +66,7 @@ $macroableClass = new class() {
 
 $macroableClass::macro('getName', function() {
    return $this->name;
-};
+});
 
 $macroableClass->getName(); // returns 'myName'
 ```
@@ -92,9 +92,9 @@ $mixin = new class() {
 
 $macroableClass->mixin($mixin);
 
-$macroableClass->mixinMethod() // returns 'mixinMethod';
+$macroableClass->mixinMethod(); // returns 'mixinMethod'
 
-$macroableClass->anotherMixinMethod() // returns 'anotherMixinMethod';
+$macroableClass->anotherMixinMethod(); // returns 'anotherMixinMethod'
 ```
 
 ## Changelog
